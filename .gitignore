@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# Outputs (generated at runtime)
+reports/
+assets/fonts/*.ttf
+
+# Data (large/sensitive)
+# data/       ← keep committed; remove this line if you want to ignore it
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright/.cache/
