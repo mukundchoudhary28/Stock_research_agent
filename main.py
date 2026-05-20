@@ -17,7 +17,7 @@ load_dotenv()  # Load .env once at startup — agents must not call this themsel
 
 from src.core.config import REPORTS_DIR
 from src.agents.supervisor.graph import supervisor
-from src.report.pdf_generator import generate_pdf
+from src.reporting.pdf_generator import generate_pdf
 
 
 # ── Pipeline runner ───────────────────────────────────────────────────────────
