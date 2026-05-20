@@ -1,10 +1,7 @@
+Imprvements:
+
 1. Currently I am using gpt-4o-mini for all my LLM activiities (search, reasoning etc). I can upgrade to GPT-4o for reasoning if i want better indepth results.
 2. Can add charts showing trends to the final report
 3. Look at what financial metrics are being displayed.
 4. Screeener has different names for Sales, Profit etc for different compnaies. For exmaple for Banks it has Financing profit instead of Operating profit. Handle that in some way.
-
-
-
-Modify the README
-Add a output report for the user to see
 

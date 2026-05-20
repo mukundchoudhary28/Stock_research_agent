@@ -150,14 +150,14 @@ python main.py "Reliance Industries" --save-state
 
 ```
 ------------------------------------------------------------
- SUMMARY
+  SUMMARY
 ------------------------------------------------------------
- Company    : Hindalco Industries (HINDALCO)
- Signal     : BUY
- Confidence : HIGH
- Horizon    : 12–18 months
- Sentiment  : POSITIVE (score: 0.72)
- Targets    : Rs.620 / Rs.680 / Rs.740
+  Company   : Hindalco Industries Limited (HINDALCO)
+  Signal    : HOLD
+  Confidence: 0.65
+  Horizon   : medium_term
+  Sentiment : cautiously_bullish (score: 0.2)
+  Targets   : Rs.800.0 / Rs.950.0 / Rs.1200.0
 ------------------------------------------------------------
 ```
 
